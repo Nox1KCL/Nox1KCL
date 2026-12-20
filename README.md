@@ -11,7 +11,6 @@ Do me a solid and check out my stuff below.
 #### Languages
 ![Go](https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=00ADD8)
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=FFD43B)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
 
 #### Backend, APIs & AI
 ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
