@@ -2,7 +2,7 @@
 # <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="6px"> What's up? I'm MK 🦗
 <img width="1400" height="420" alt="image" src="https://github.com/user-attachments/assets/1ee1d741-18dd-4b25-9e2f-a2f4d486ed6e" />
 
-### **I'm a just Golang / Python developer.**
+### **I'm a Golang / Python developer.**
 Do me a solid and check out my stuff below.
 
 ---
